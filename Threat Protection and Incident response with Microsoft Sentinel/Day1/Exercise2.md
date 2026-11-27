@@ -25,12 +25,6 @@ In this lab, you will enable and configure data connectors in Microsoft Sentinel
       ```
 
  1. On the left side menu, select **Microsoft Sentinel (1)** > **Content management (2)** and select **Content hub (3)** under the Configuration.
-
-     ![Picture 1](./images/p1t3s1.png)
-
-1. You will notice a message may appear advising that new spaces are being created, as this may take up to 10 minutes.
-
-    ![Image](./images/l2t1s3.png)
  
  1. On the Content hub page, search for **Microsoft Entra ID (1)**, then select **Microsoft Entra ID (2)** Data connector from the dropdown list and click on **Install (3)** to install it.
 
