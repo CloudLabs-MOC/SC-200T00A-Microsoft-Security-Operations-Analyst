@@ -31,12 +31,11 @@ In this lab, you will enable and configure data connectors in Microsoft Sentinel
     ![Picture 1](./images/l2t1s4.png)
 
     > **Hint:** Zoom your browser to **70–80%** for a better view during the lab.
+    > **Note:** The Content Hub is likely to take 10-15 minutes to completely load.
 
     ![Picture 1](./images/Ex2-14a.png)
 
  1. From the left hand pane, click on **Configuration (1)** under **Microsoft Sentinel** select **Data connectors (2)** and expand **Microsoft Entra ID (3)** data connector and click on it, then select the **Open connector page (4)** on the connector information blade.
-
-    ![Picture](./images/l2t1s5.png)
 
  1. Check the box for **Sign-in Logs (1)** and **Audit Logs (2)** options under the Configuration, then select **Apply Changes (3)**.
 
@@ -56,8 +55,6 @@ In this lab, you will enable and configure data connectors in Microsoft Sentinel
 In this task, you will connect the Microsoft Defender for Cloud connector.
 
 1. On the left side menu, select **Microsoft Sentinel (1)** > **Content management (2)** and select **Content hub (3)** under the Configuration.
-
-    ![Picture 1](./images/p1t3s1.png)
 
 1. On **Content hub** page, search for **Microsoft Defender for Cloud (1)** and **expand it (2)** from the list, then select **Tenant-based Microsoft Defender for Cloud (3)** Data connector and click on **Install Solution (4)** to install it.
 
@@ -83,8 +80,6 @@ In this task, you will connect the Azure Activity connector.
 
 1. On the left side menu, select **Microsoft Sentinel (1)** > **Content management (2)** and select **Content hub (3)** under the Configuration.
 
-    ![Picture 1](./images/p1t3s1.png)
-
 1. On **Content hub** page, search for **Azure Activity (1)** and select **Azure Activity (2)** Data connector from the list,  and click on **Install (3)** to install it.
 
     ![Picture](./images/l2t3s2.png)
@@ -92,8 +87,6 @@ In this task, you will connect the Azure Activity connector.
     >**Note:** If it doesn’t complete after a few minutes, you may be redirected to **Settings → Microsoft Sentinel**. Just **sign out** of all browser sessions and **sign in** again 2-3 times.  
 
 1. Now, navigate to **Data connectors (1)** page, select the **Azure Activity (2)** Data connector, and select the **Open connector page (3)** on the connector information blade.
-
-    ![Picture](../Day1/images/Ex2-05a.png)
 
 1. In the Configuration area, scroll down and under "2. Connect your subscriptions..." select **Launch Azure Policy Assignment wizard>**.
 
@@ -107,9 +100,7 @@ In this task, you will connect the Azure Activity connector.
 
     ![Picture](./images/Ex2-09.png)
 
-1. Select the **Remediation** tab and select the **Create a remediation task (1)** checkbox. This action will apply the policy to existing Azure resources.
-
-1. Select the **Review + Create (2)** button to review the configuration.
+1. Select the **Remediation** tab and select the **Create a remediation task (1)** checkbox. This action will apply the policy to existing Azure resources. Select the **Review + Create (2)** button to review the configuration.
 
     ![Picture](./images/Ex2-10.png)
 
