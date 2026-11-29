@@ -35,8 +35,6 @@ In this task, you will configure table tiering in Microsoft Sentinel to optimize
     - **Analytics retention (2):** Note the current value (default: 30 days)
     - **Total retention (3):** Note the current value (default: 30 days)
 
-    ![](images/l4t2s4.png)
-
 1. Change the **Table plan (1)** to **Basic** using the dropdown. Observe that the interactive retention is now limited to **30 days** while the total retention period can extend up to **12 years (2)**.
 
     ![](images/l4t2s5.png)
@@ -47,11 +45,11 @@ In this task, you will configure table tiering in Microsoft Sentinel to optimize
 
     ![](images/l4t2s6.png)
 
-    >**Note:** It may take a few minutes for the table plan change to take effect. The table will continue to serve interactive queries during this transition.
-
 1. Return to the **Tables** page and locate the **AzureActivity (1)** table. Click the **ellipsis (…) (2)** menu and select **Manage table (3)** to explore its settings.
 
     ![](images/sentinel10.png)
+
+    >**Note:** It may take a few minutes for the table plan change to take effect. The table will continue to serve interactive queries during this transition.
 
 1. In the **Manage table** blade for **AzureActivity**, look at the **Table plan** field. Note that it is displayed as **Analytics** but is grayed out and not editable from this blade.
 
