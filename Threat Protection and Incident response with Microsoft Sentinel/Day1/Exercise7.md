@@ -33,7 +33,7 @@ In this task, you will verify that your Microsoft Sentinel workspace is connecte
    https://security.microsoft.com
    ```
 
-2. From the left navigation pane, expand **System (1)**, select **Settings (2)**, and then choose **Microsoft Sentinel (3)**.
+2. From the left navigation pane, expand **Setup & Configuration (1)**, select **Settings (2)**, and then choose **Microsoft Sentinel (3)**.
 
     ![](./images/mcp-image3.png)
 
