@@ -17,7 +17,9 @@ In this lab, you will configure Microsoft Sentinel to perform Entity Behaviour A
 
 In this task, you will explore Entity behaviour analytics in Microsoft Sentinel.
 
-1. In the Defender portal, navigate to **Setup and configuration (2)** under **System (1)** and click on **Microsoft Sentinel (3)**.
+1. In the Defender portal, navigate to **Setup & configuration (2)** under **System (1)** and click on **Microsoft Sentinel (3)**.
+
+      ![Picture 1](./images/sent6.png)
 
 1. From the left pane, in **SIEM workspaces (1)**, select Microsoft Sentinel workspace **uniquenamesentinel (2)**.
 
@@ -35,7 +37,9 @@ In this task, you will explore Entity behaviour analytics in Microsoft Sentinel.
 
 In this task, you will confirm that Anomalies analytics rules are enabled.
 
-1. In the Microsoft Defender portal, select **Analytics (2)** under **Configuration (1)** from the left hand pane.
+1. In the Microsoft Defender portal, select **Microsoft Sentinel (1)** > **Configuration (2)** > **Analytics (3)** from the left hand pane.
+
+      ![Picture 1](./images/sent7.png)
 
 1. You should now be at the **Analytics Rules** page. On **Anomalies (1)** tab, confirm **Status is Enabled (2)** for all the rules.
 
