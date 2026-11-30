@@ -32,8 +32,10 @@ In this task, you will configure table tiering in Microsoft Sentinel to optimize
 1. In the **Manage table** blade, review the current settings:
 
     - **Table plan (1):** Observe that it is currently set to **Analytics**
-    - **Analytics retention (2):** Note the current value (default: 30 days)
-    - **Total retention (3):** Note the current value (default: 30 days)
+    - **Analytics retention (2):** Same as workspace settings (30 days)
+    - **Total retention (3):** Same as analytics retention (30 days)
+
+         ![Picture 1](./images/ex6.png)
 
 1. Change the **Table plan (1)** to **Basic** using the dropdown. Observe that the interactive retention is now limited to **30 days** while the total retention period can extend up to **12 years (2)**.
 
