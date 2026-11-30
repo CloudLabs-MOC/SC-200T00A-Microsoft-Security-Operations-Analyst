@@ -25,6 +25,8 @@ In this lab, you will enable and configure data connectors in Microsoft Sentinel
       ```
 
  1. On the left side menu, select **Microsoft Sentinel (1)** > **Content management (2)** and select **Content hub (3)** under the Configuration.
+
+       ![Picture 1](./images/sent1.png)
  
  1. On the Content hub page, search for **Microsoft Entra ID (1)**, then select **Microsoft Entra ID (2)** Data connector from the dropdown list and click on **Install (3)** to install it.
 
@@ -36,6 +38,8 @@ In this lab, you will enable and configure data connectors in Microsoft Sentinel
     ![Picture 1](./images/Ex2-14a.png)
 
  1. From the left hand pane, click on **Configuration (1)** under **Microsoft Sentinel** select **Data connectors (2)** and expand **Microsoft Entra ID (3)** data connector and click on it, then select the **Open connector page (4)** on the connector information blade.
+
+       ![Picture 1](./images/sent3.png)
 
  1. Check the box for **Sign-in Logs (1)** and **Audit Logs (2)** options under the Configuration, then select **Apply Changes (3)**.
 
@@ -86,7 +90,9 @@ In this task, you will connect the Azure Activity connector.
 
     >**Note:** If it doesn’t complete after a few minutes, you may be redirected to **Settings → Microsoft Sentinel**. Just **sign out** of all browser sessions and **sign in** again 2-3 times.  
 
-1. Now, navigate to **Data connectors (1)** page, select the **Azure Activity (2)** Data connector, and select the **Open connector page (3)** on the connector information blade.
+1. From the left hand pane, click on **Configuration (1)** under **Microsoft Sentinel** select **Data connectors (2)** select the **Azure Activity (3)** Data connector, and select the **Open connector page (4)** on the connector information blade.
+
+     ![Picture 1](./images/sent2.png)
 
 1. In the Configuration area, scroll down and under "2. Connect your subscriptions..." select **Launch Azure Policy Assignment wizard>**.
 
