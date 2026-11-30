@@ -56,7 +56,7 @@ In this exercise, you will complete the following tasks:
    
    ![](./images/l3t1s10.png)
 
-1. Now you have installed the **Microsoft Defender XDR solution for Sentinel** 
+1. Now, you have installed the **Microsoft Defender XDR solution for Sentinel** 
 
 > **Congratulations** on completing the task! Now, it's time to validate it. Here are the steps:
 > - If you receive a success message, you can proceed to the next task.

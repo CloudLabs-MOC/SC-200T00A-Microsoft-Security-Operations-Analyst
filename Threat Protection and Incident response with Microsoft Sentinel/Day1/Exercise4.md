@@ -39,7 +39,7 @@ In this task, you will connect the Threat Intelligence data connector in Microso
 
 1. On the left side menu, select **Microsoft Sentinel (1)** > **Content management (2)** and select **Content hub (3)** under the Configuration.
 
-   ![Picture 1](./images/p1t3s1.png)
+    ![Picture 1](./images/sent1.png)
 
 1. On the Content hub page search bar type **Threat Intelligence (NEW) (1)**, select **Threat Intelligence (NEW) (2)** from the list, then click on **Install (3)**. 
 
@@ -57,13 +57,10 @@ In this task, you will connect the Threat Intelligence data connector in Microso
 
 In this task, you will create an indicator in Microsoft Sentinel.
 
-1. On the left side menu, expand **Threat intelligence (1)** from the left hand menu and select **Intel management (2)**. 
+1. On the left side menu, expand **Threat intelligence (1)** from the left hand menu and select **Intel Explorer (2)**. Navigate to the **Indicators (3)** tab and click on **New (4)**.
 
-1. On **Intel management** page, click on **+ New (3)** under Indicator, then select **TI object (4)**.
+      ![Picture 1](./images/sent4.png)
 
-   ![](./images/image4.png)
-
-1. Review the different indicator types available in the ***Types*** dropdown. Select the **domain-name**. Enter your initials in the Domain box. You can use **onmicrosoft.com**.
 1. On **New TI objects** pane, enter the following details:
 
     - **Object type:** Select **Indicator (1)** from the dropdown menu.
@@ -124,9 +121,9 @@ In this task, you will create an indicator in Microsoft Sentinel.
 
 In this task, you will change the retention period for the SecurityEvent table.
 
-1. In Microsoft Sentinel, select the **Configuration** and select the **Tables** option.
+1. In **Microsoft Sentinel (1)**, select the **Configuration (2)** and select the **Tables (3)** option.
 
-   ![](./images/321.png)
+      ![Picture 1](./images/sent5.png)
 
 1. To search  type **SecurityEvent (1)** in the search bar and select the table **SecurityEvent (2)**.
 
