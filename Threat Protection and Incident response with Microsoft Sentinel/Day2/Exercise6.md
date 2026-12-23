@@ -15,7 +15,7 @@ In this lab, you will perform the following:
 - Task 3: Correlate the sources into a single attack timeline
 - Task 4: Turn a hunting query into a custom detection rule
 
-    > **Note:** This lab uses the sample tables `CrowdStrikeAlerts_CL`, `PaloAltoTraffic_CL`, `OktaSSO_CL`, and `AWSCloudTrail_CL` created by the sample-data injection script in the prerequisite lab. If these tables are not present, run `Inject-SentinelSampleData.ps1` from Cloud Shell before continuing.
+    > **Note:** This lab uses the sample tables `CrowdStrikeAlerts_CL`, `PaloAltoTraffic_CL`, `OktaSSO_CL`, and `AWSCloudTrail_CL` created by the sample-data scripts that you run in Task 1. `Inject-HuntingSampleData.ps1` adds data to all four tables, so if any of them is missing, run that script again from Cloud Shell before continuing.
 
     > **Scenario:** The sample data tells one connected story. A user, **bob.smith**, is compromised: his Okta account is taken over from a foreign IP and his MFA is disabled; his workstation **FINANCE-WKS-07** (`10.20.4.17`) then shows endpoint alerts across multiple attack stages and scans the internal network; and a service account enumerates the AWS environment. Your job is to piece this together from four separate data sources.
 
@@ -31,7 +31,7 @@ In this task, you will get a bird's-eye view of your workspace - which tables ho
 
    ![Picture](./images/new2.png)
 
-1. Update these lines at the top of the file: Replace each placeholder with your actual value and Save the file with **Ctrl+S**, then close the editor.
+1. Update these lines at the top of the file: Replace any existing or blank value with the actual value for your environment and save the file with **Ctrl+S**, then close the editor.
 
     ```powershell
     $SubscriptionId    = "YOUR_SUBSCRIPTION_ID"
@@ -44,7 +44,7 @@ In this task, you will get a bird's-eye view of your workspace - which tables ho
 
 1. Open the **Inject-SentinelSampleData.ps1** and **Add-CrowdStrikeMatchAlert.ps1** files.
 
-2. In both files, update the following variables with the appropriate values for your environment, and then save the changes.
+2. In both files, replace the existing values of the following variables with the appropriate values for your environment, and then save the changes.
 
    ```powershell
    $SubscriptionId    = "YOUR_SUBSCRIPTION_ID"
@@ -52,6 +52,10 @@ In this task, you will get a bird's-eye view of your workspace - which tables ho
    $WorkspaceName     = "YOUR_LOG_ANALYTICS_WORKSPACE"
    $Location          = "Use the Microsoft Sentinel workspace location"
    ```
+
+   > **Note:** `$Location` is only present in **Inject-SentinelSampleData.ps1**. Skip it in **Add-CrowdStrikeMatchAlert.ps1**.
+
+   > **Important:** In **Add-CrowdStrikeMatchAlert.ps1**, also change the value of `$DeviceName` from `winvm` to **cvm-<inject key="DeploymentID" enableCopy="false"/>**. This is the device you will onboard in the next lab, and the name must match exactly for the CrowdStrike alert to be linked to it.
 
 1. Navigate to Azure Portal and click on **Cloudshell.**
 
@@ -77,7 +81,7 @@ In this task, you will get a bird's-eye view of your workspace - which tables ho
 
    ![Picture](./images/Ex2-workspaceoverviewc.png)
 
-1. Similarly perform **step 9-10** to upload the remaining two files, **`Inject-SentinelSampleData.ps1` and `Add-CrowdStrikeMatchAlert.ps1`**.
+1. Similarly perform **step 9-10** to upload the remaining two files, **`Inject-HuntingSampleData.ps1` and `Add-CrowdStrikeMatchAlert.ps1`**.
 
 1. Once the files are uploaded successfully, run using the below commands.
 
